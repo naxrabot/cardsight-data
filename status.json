@@ -1,39 +1,39 @@
 {
- "version": 1796724694,
- "generated": "2026-12-08T10:11:37Z",
+ "version": 1796808129,
+ "generated": "2026-12-09T09:22:12Z",
  "counts": {
   "en": 23919,
   "ja": 13361,
   "zh-tw": 7436,
   "zh-cn": 877
  },
- "fingerprints": 49648,
+ "fingerprints": 49900,
  "files": {
   "catalog.json.gz": {
-   "sha256": "88c39542163c7606879867f600a890686943a43dea4ed48b5caf9cc890a095d4",
-   "size": 4766221
+   "sha256": "34bd924168dcaa41ad214cdc952e742f5791ab867036d81e47582d13c2a40c8a",
+   "size": 4771991
   },
   "emb.bin": {
-   "sha256": "7d6c38d306cd8045c8707e0d584922a5adcd8ca48cffe282b2df7bd918a9605a",
-   "size": 28051480
+   "sha256": "253f31673109a4a5d0990dd503529b5210c46d137642b335a9aca0142801a80f",
+   "size": 28180504
   },
   "embedder.tflite": {
    "sha256": "11af3c560dfeed7737cb4c03c23bf52a8403020784192d4dea0b74862a12828d",
    "size": 10889458
   },
   "sealed.json.gz": {
-   "sha256": "bf9eb90ea16e9c2b71b43c56d932f807dfdc9f84f60d72b1f0266306efaa1c9b",
-   "size": 169417
+   "sha256": "15db2632f208fd0f87b07402683312ad74a8526e24fb920126b264e069fa58bc",
+   "size": 169408
   },
   "emb3.bin": {
-   "sha256": "fee040f9091e2fe2918a15196b411a56757c52c0d7266d14f61cb57fc081d4fc",
-   "size": 12709904
+   "sha256": "31def9faabf78d4feb527cc32e48c2d16ebe24d8c1a3e7c64b60f5fd422efbb7",
+   "size": 12774416
   },
   "cardnet.onnx": {
    "sha256": "08a796c26a781645be6c54f8215dcaf02b0810f569c1604f627c1ba5427bc926",
    "size": 18114531
   }
  },
- "eur_usd": 1.0865,
- "sealed": 2537
+ "eur_usd": 1.0846,
+ "sealed": 2538
 }
